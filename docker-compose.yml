@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/csd113/rustchan:1.6.0
+    ports:
+      - "8080"
+    volumes:
+      - rustchan-data:/data
+    restart: unless-stopped
